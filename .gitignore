@@ -1,3 +1,16 @@
+# Ignore the raw data (it's better for people to download it themselves)
+*.csv
+*.zip
+*.xlsx
+
+# Ignore Python system files
+__pycache__/
+*.py[cod]
+
+# Ignore folder/system junk
+.DS_Store
+.ipynb_checkpoints/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
